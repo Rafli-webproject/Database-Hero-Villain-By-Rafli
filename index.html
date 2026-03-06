@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Superhero Database</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Superhero Database By Rafli</h1>
+</header>
+
+<div class="search-box">
+  <input type="text" id="inputHero" placeholder="Enter name caracter">
+  
+  <select id="filterAlignment">
+    <option value="all">All</option>
+    <option value="good">Hero</option>
+    <option value="bad">Villain</option>
+    <option value="neutral">Anti-Hero</option>
+  </select>
+
+  <button onclick="cariHero()">Search</button>
+  <button onclick="hapusData()" class="danger">Clear</button>
+</div>
+
+<div id="hasil" class="grid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(0, 10, 20);
+  color: gray;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(white, gray);
+  backdrop-filter: blur(10px);
+}
+
+/* Search Box */
+.search-box {
+  text-align: center;
+  padding: 20px;
+}
+
+.search-box input,
+.search-box select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin: 5px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #00c6ff;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #0072ff;
+  transform: scale(1.05);
+}
+
+button.danger {
+  background: crimson;
+}
+
+button.danger:hover {
+  background: darkred;
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: linear-gradient(white, black);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 180px;
+  border-radius: 10px;
+}
+
+.details {
+  margin-top: 10px;
+  text-align: left;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 3px;   /* lebih kotak */
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.card button:hover {
+  background: gray;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
